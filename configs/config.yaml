@@ -1,0 +1,33 @@
+seed: 42
+
+data:
+  dataset: "CIFAR-10"
+  data_dir: "./data"
+  train_split: 0.8
+  val_split: 0.1
+  test_split: 0.1
+  batch_size: 128
+  num_workers: 2
+
+model:
+  name: "ResNet18"
+  num_classes: 10
+  pretrained: false
+  dropout: 0.3
+
+training:
+  epochs: 50
+  optimizer: "AdamW"
+  learning_rate: 0.001
+  weight_decay: 0.0005
+  scheduler: "CosineAnnealingLR"
+  T_max: 50
+  early_stopping_patience: 7
+
+evaluation:
+  primary_metric: "f1_macro"
+
+logging:
+  tensorboard_dir: "./logs/tensorboard"
+  mlflow_tracking_uri: "./logs/mlruns"
+  experiment_name: "cifar10-resnet18"
