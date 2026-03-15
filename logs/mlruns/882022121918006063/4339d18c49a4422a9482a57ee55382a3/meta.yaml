@@ -1,0 +1,14 @@
+artifact_uri: file:C:/Users/aymen/Downloads/IA/logs/mlruns/882022121918006063/4339d18c49a4422a9482a57ee55382a3/artifacts
+end_time: null
+entry_point_name: ''
+experiment_id: '882022121918006063'
+lifecycle_stage: active
+run_id: 4339d18c49a4422a9482a57ee55382a3
+run_name: capable-auk-759
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1773541732458
+status: 1
+tags: []
+user_id: aymen

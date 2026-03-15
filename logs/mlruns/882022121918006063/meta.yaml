@@ -1,0 +1,7 @@
+artifact_location: file:C:/Users/aymen/Downloads/IA/logs/mlruns/882022121918006063
+creation_time: 1773541732252
+experiment_id: '882022121918006063'
+last_update_time: 1773541732252
+lifecycle_stage: active
+name: cifar10-resnet18
+workspace: default
